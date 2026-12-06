@@ -1,0 +1,12 @@
+{
+  "name": "remote-loom-protocol-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": "22.14.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node tools/bench.mjs"
+  }
+}

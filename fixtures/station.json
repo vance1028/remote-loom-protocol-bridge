@@ -1,0 +1,161 @@
+{
+  "parameters": {
+    "adapter": {
+      "one": 1,
+      "available": [
+        12,
+        37
+      ],
+      "oldProof": 14,
+      "newProof": 16
+    },
+    "serial": {
+      "echoMaxTick": 20,
+      "legacyReplyMin": 26,
+      "maxFrameLength": 64
+    },
+    "training": {
+      "old": {
+        "needed": [
+          "monitor",
+          "weave"
+        ],
+        "latest": 56
+      },
+      "new": {
+        "needed": [
+          "write",
+          "read"
+        ],
+        "latest": 51
+      },
+      "independent": "monitor"
+    },
+    "legacy": {
+      "start": "7e",
+      "end": "7f",
+      "check": "各正文无符号字节和取低8位"
+    },
+    "modern": {
+      "start": "02",
+      "end": "03",
+      "length": "载荷字节数"
+    },
+    "load": {
+      "sharedEmitter": 1,
+      "acceptanceAt": 30,
+      "turnaroundGuard": 5
+    }
+  },
+  "devices": [
+    [
+      "old-serial",
+      "line",
+      5
+    ],
+    [
+      "new-serial",
+      "binary",
+      10
+    ],
+    [
+      "cabling",
+      "udp",
+      7
+    ],
+    [
+      "operator",
+      "binary",
+      9
+    ]
+  ],
+  "events": [
+    [
+      2,
+      "cabling",
+      "wiring",
+      {
+        "panel": "p0",
+        "plug": "t1",
+        "device": "old",
+        "connected": true,
+        "at": 2
+      }
+    ],
+    [
+      5,
+      "old-serial",
+      "serial",
+      {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100203157f",
+        "localTick": 9,
+        "direction": "echo",
+        "boot": 5
+      }
+    ],
+    [
+      7,
+      "old-serial",
+      "serial",
+      {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100402167f",
+        "localTick": 38,
+        "direction": "receive",
+        "boot": 5
+      }
+    ],
+    [
+      10,
+      "new-serial",
+      "serial",
+      {
+        "gateway": "G",
+        "wireId": "2",
+        "bytes": "0202055503",
+        "localTick": 45,
+        "direction": "receive",
+        "boot": 10
+      }
+    ],
+    [
+      17,
+      "operator",
+      "trial",
+      {
+        "request": "T7",
+        "device": "n2",
+        "actualChapter": 0,
+        "effect": "pending"
+      }
+    ],
+    [
+      20,
+      "cabling",
+      "wiring",
+      {
+        "panel": "p0",
+        "plug": "p2",
+        "device": "n2",
+        "connected": true,
+        "at": 20
+      }
+    ],
+    [
+      22,
+      "new-serial",
+      "hello",
+      {
+        "device": "n2",
+        "features": [
+          "monitor",
+          "read"
+        ],
+        "generation": 10
+      }
+    ]
+  ]
+}
