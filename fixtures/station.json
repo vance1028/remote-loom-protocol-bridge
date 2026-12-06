@@ -45,6 +45,11 @@
       "sharedEmitter": 1,
       "acceptanceAt": 30,
       "turnaroundGuard": 5
+    },
+    "unknownWrite": {
+      "maxQuietAfterWriteTicks": 61,
+      "carriesLegacyCommandId": false,
+      "independentMonitor": true
     }
   },
   "devices": [
@@ -155,6 +160,30 @@
           "read"
         ],
         "generation": 10
+      }
+    ],
+    [
+      29,
+      "old-serial",
+      "serial",
+      {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100402167f",
+        "localTick": 63,
+        "direction": "receive",
+        "boot": 5
+      }
+    ],
+    [
+      32,
+      "operator",
+      "trial",
+      {
+        "request": "T7",
+        "device": "old",
+        "actualChapter": 1,
+        "effect": "pos-confirmed"
       }
     ]
   ]
