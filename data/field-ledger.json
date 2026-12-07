@@ -1,0 +1,593 @@
+{
+  "schema": "loom-field-ledger/1",
+  "createdAt": "2026-12-07T08:44:16.557Z",
+  "updatedAt": "2026-12-07T08:44:17.276Z",
+  "runSeq": 9,
+  "station": null,
+  "machines": [],
+  "identities": {
+    "new-serial": {
+      "channel": "new-serial",
+      "firstSeenAt": "2026-12-07T08:44:17.082Z",
+      "name": "n2",
+      "features": [
+        "monitor",
+        "read"
+      ],
+      "generation": 10,
+      "boot": 10,
+      "helloAt": 22,
+      "helloSession": "sess-mxd0xmpg-5bcapn",
+      "lastSeenAt": "2026-12-07T08:44:17.082Z"
+    }
+  },
+  "wiring": [
+    {
+      "key": "cabling:7:1:wiring",
+      "at": 2,
+      "position": 1,
+      "boot": 7,
+      "body": {
+        "panel": "p0",
+        "plug": "t1",
+        "device": "old",
+        "connected": true,
+        "at": 2
+      }
+    },
+    {
+      "key": "cabling:7:2:wiring",
+      "at": 20,
+      "position": 2,
+      "boot": 7,
+      "body": {
+        "panel": "p0",
+        "plug": "p2",
+        "device": "n2",
+        "connected": true,
+        "at": 20
+      }
+    }
+  ],
+  "routes": {
+    "old": {
+      "routeKey": "old",
+      "firstSeenAt": "2026-12-07T08:44:16.582Z",
+      "evidence": [
+        "serial:3"
+      ],
+      "logicalDevice": "old",
+      "panelChannel": "cabling",
+      "panel": "p0",
+      "plug": "t1",
+      "connected": true,
+      "wiringAt": 2,
+      "wiringLocalAt": 2,
+      "wiringBoot": 7,
+      "_wiringSession": "sess-mxd0xmpg-5bcapn",
+      "lastSeenAt": "2026-12-07T08:44:17.162Z",
+      "trust": "verified",
+      "channel": "old-serial",
+      "gateway": "G",
+      "wireId": "1",
+      "protocol": "legacy",
+      "protocolValid": true,
+      "lastTick": 63,
+      "lastSerialAt": 29,
+      "boot": 5,
+      "_serialSession": "sess-mxd0xmpg-5bcapn",
+      "hasValidReport": true,
+      "lastSummary": "旧机实际张紧回报（正文 10 04 02）",
+      "verifiedCapabilities": [
+        "monitor",
+        "weave"
+      ],
+      "declaredFeatures": [],
+      "issuableCommands": [
+        "monitor",
+        "weave"
+      ],
+      "hasPosConfirmedEffect": true
+    },
+    "n2": {
+      "routeKey": "n2",
+      "firstSeenAt": "2026-12-07T08:44:17.009Z",
+      "evidence": [
+        "serial:1"
+      ],
+      "logicalDevice": "n2",
+      "channel": "new-serial",
+      "gateway": "G",
+      "wireId": "2",
+      "protocol": "modern",
+      "protocolValid": true,
+      "lastTick": 45,
+      "lastSerialAt": 10,
+      "boot": 10,
+      "_serialSession": "sess-mxd0xmpg-5bcapn",
+      "lastSeenAt": "2026-12-07T08:44:17.082Z",
+      "hasValidReport": true,
+      "lastSummary": "新机轮询实际回执（op=05 code=0x55）",
+      "verifiedCapabilities": [
+        "monitor",
+        "read"
+      ],
+      "declaredFeatures": [
+        "monitor",
+        "read"
+      ],
+      "issuableCommands": [
+        "monitor",
+        "read"
+      ],
+      "trust": "verified",
+      "panelChannel": "cabling",
+      "panel": "p0",
+      "plug": "p2",
+      "connected": true,
+      "wiringAt": 20,
+      "wiringLocalAt": 20,
+      "wiringBoot": 7,
+      "_wiringSession": "sess-mxd0xmpg-5bcapn",
+      "generation": 10,
+      "_helloSession": "sess-mxd0xmpg-5bcapn"
+    }
+  },
+  "observations": [
+    {
+      "key": "cabling:7:1:wiring",
+      "at": 2,
+      "device": "cabling",
+      "boot": 7,
+      "position": 1,
+      "kind": "wiring",
+      "body": {
+        "panel": "p0",
+        "plug": "t1",
+        "device": "old",
+        "connected": true,
+        "at": 2
+      },
+      "decoded": null,
+      "receivedAt": "2026-12-07T08:44:16.581Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "old-serial:5:1:serial",
+      "at": 5,
+      "device": "old-serial",
+      "boot": 5,
+      "position": 1,
+      "kind": "serial",
+      "body": {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100203157f",
+        "localTick": 9,
+        "direction": "echo",
+        "boot": 5
+      },
+      "decoded": {
+        "ok": true,
+        "protocol": "legacy",
+        "hex": "7e100203157f",
+        "start": 126,
+        "end": 127,
+        "body": {
+          "type": "Buffer",
+          "data": [
+            16,
+            2,
+            3
+          ]
+        },
+        "bodyHex": "100203",
+        "checksum": 21,
+        "expectedChecksum": 21,
+        "checksumValid": true,
+        "reason": null,
+        "command": 16
+      },
+      "receivedAt": "2026-12-07T08:44:16.652Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "old-serial:5:2:serial",
+      "at": 7,
+      "device": "old-serial",
+      "boot": 5,
+      "position": 2,
+      "kind": "serial",
+      "body": {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100402167f",
+        "localTick": 38,
+        "direction": "receive",
+        "boot": 5
+      },
+      "decoded": {
+        "ok": true,
+        "protocol": "legacy",
+        "hex": "7e100402167f",
+        "start": 126,
+        "end": 127,
+        "body": {
+          "type": "Buffer",
+          "data": [
+            16,
+            4,
+            2
+          ]
+        },
+        "bodyHex": "100402",
+        "checksum": 22,
+        "expectedChecksum": 22,
+        "checksumValid": true,
+        "reason": null,
+        "command": 16
+      },
+      "receivedAt": "2026-12-07T08:44:16.735Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "new-serial:10:1:serial",
+      "at": 10,
+      "device": "new-serial",
+      "boot": 10,
+      "position": 1,
+      "kind": "serial",
+      "body": {
+        "gateway": "G",
+        "wireId": "2",
+        "bytes": "0202055503",
+        "localTick": 45,
+        "direction": "receive",
+        "boot": 10
+      },
+      "decoded": {
+        "ok": true,
+        "protocol": "modern",
+        "hex": "0202055503",
+        "start": 2,
+        "end": 3,
+        "length": 2,
+        "payload": {
+          "type": "Buffer",
+          "data": [
+            5,
+            85
+          ]
+        },
+        "payloadHex": "0555",
+        "op": 5
+      },
+      "receivedAt": "2026-12-07T08:44:16.827Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "operator:9:1:trial",
+      "at": 17,
+      "device": "operator",
+      "boot": 9,
+      "position": 1,
+      "kind": "trial",
+      "body": {
+        "request": "T7",
+        "device": "n2",
+        "actualChapter": 0,
+        "effect": "pending"
+      },
+      "decoded": null,
+      "receivedAt": "2026-12-07T08:44:16.923Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "cabling:7:2:wiring",
+      "at": 20,
+      "device": "cabling",
+      "boot": 7,
+      "position": 2,
+      "kind": "wiring",
+      "body": {
+        "panel": "p0",
+        "plug": "p2",
+        "device": "n2",
+        "connected": true,
+        "at": 20
+      },
+      "decoded": null,
+      "receivedAt": "2026-12-07T08:44:17.008Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "new-serial:10:2:hello",
+      "at": 22,
+      "device": "new-serial",
+      "boot": 10,
+      "position": 2,
+      "kind": "hello",
+      "body": {
+        "device": "n2",
+        "features": [
+          "monitor",
+          "read"
+        ],
+        "generation": 10
+      },
+      "decoded": null,
+      "receivedAt": "2026-12-07T08:44:17.077Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "old-serial:5:3:serial",
+      "at": 29,
+      "device": "old-serial",
+      "boot": 5,
+      "position": 3,
+      "kind": "serial",
+      "body": {
+        "gateway": "G",
+        "wireId": "1",
+        "bytes": "7e100402167f",
+        "localTick": 63,
+        "direction": "receive",
+        "boot": 5
+      },
+      "decoded": {
+        "ok": true,
+        "protocol": "legacy",
+        "hex": "7e100402167f",
+        "start": 126,
+        "end": 127,
+        "body": {
+          "type": "Buffer",
+          "data": [
+            16,
+            4,
+            2
+          ]
+        },
+        "bodyHex": "100402",
+        "checksum": 22,
+        "expectedChecksum": 22,
+        "checksumValid": true,
+        "reason": null,
+        "command": 16
+      },
+      "receivedAt": "2026-12-07T08:44:17.162Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    },
+    {
+      "key": "operator:9:2:trial",
+      "at": 32,
+      "device": "operator",
+      "boot": 9,
+      "position": 2,
+      "kind": "trial",
+      "body": {
+        "request": "T7",
+        "device": "old",
+        "actualChapter": 1,
+        "effect": "pos-confirmed"
+      },
+      "decoded": null,
+      "receivedAt": "2026-12-07T08:44:17.250Z",
+      "session": "sess-mxd0xmpg-5bcapn",
+      "source": "live"
+    }
+  ],
+  "requests": [],
+  "replies": [
+    {
+      "replyKey": "old-serial:5:2",
+      "receivedAt": "2026-12-07T08:44:16.748Z",
+      "observationKey": "old-serial:5:2:serial",
+      "channelId": "old-serial",
+      "routeKey": "old",
+      "logicalDevice": "old",
+      "lineKey": "G:1",
+      "hex": "7e100402167f",
+      "protocol": "legacy",
+      "localTick": 38,
+      "direction": "receive",
+      "at": 7,
+      "summary": "旧机实际张紧回报（正文 10 04 02）",
+      "kind": "legacy-tension-report",
+      "checksumValid": true
+    },
+    {
+      "replyKey": "new-serial:10:1",
+      "receivedAt": "2026-12-07T08:44:16.839Z",
+      "observationKey": "new-serial:10:1:serial",
+      "channelId": "new-serial",
+      "routeKey": "new",
+      "logicalDevice": "new",
+      "lineKey": "G:2",
+      "hex": "0202055503",
+      "protocol": "modern",
+      "localTick": 45,
+      "direction": "receive",
+      "at": 10,
+      "summary": "新机轮询实际回执（op=05 code=0x55）",
+      "kind": "modern-poll-receipt",
+      "checksumValid": true
+    },
+    {
+      "replyKey": "old-serial:5:3",
+      "receivedAt": "2026-12-07T08:44:17.173Z",
+      "observationKey": "old-serial:5:3:serial",
+      "channelId": "old-serial",
+      "routeKey": "old",
+      "logicalDevice": "old",
+      "lineKey": "G:1",
+      "hex": "7e100402167f",
+      "protocol": "legacy",
+      "localTick": 63,
+      "direction": "receive",
+      "at": 29,
+      "summary": "旧机实际张紧回报（正文 10 04 02）",
+      "kind": "legacy-tension-report",
+      "checksumValid": true
+    }
+  ],
+  "jobs": {
+    "T7": {
+      "kind": "joint-trial",
+      "chapters": [
+        {
+          "device": "n2",
+          "chapter": 0,
+          "effect": "pending",
+          "at": 17,
+          "position": 1,
+          "boot": 9,
+          "key": "n2:0:pending:1"
+        },
+        {
+          "device": "old",
+          "chapter": 1,
+          "effect": "pos-confirmed",
+          "at": 32,
+          "position": 2,
+          "boot": 9,
+          "key": "old:1:pos-confirmed:2"
+        }
+      ],
+      "ownership": {
+        "holder": "training-center",
+        "groups": [
+          "old",
+          "new"
+        ]
+      },
+      "state": "in-progress",
+      "current": {
+        "device": "old",
+        "chapter": 1,
+        "effect": "pos-confirmed",
+        "at": 32,
+        "position": 2,
+        "boot": 9,
+        "key": "old:1:pos-confirmed:2"
+      },
+      "id": "T7",
+      "updatedAt": "2026-12-07T08:44:17.250Z"
+    }
+  },
+  "allocations": [],
+  "occupancy": {},
+  "pathOccupancy": {},
+  "reconciliation": [
+    {
+      "at": 32,
+      "type": "display-change",
+      "request": "T7",
+      "from": "n2#ch0:pending",
+      "to": "old#ch1:pos-confirmed",
+      "kind": "cross-end-reassignment-or-late-response"
+    }
+  ],
+  "audit": [
+    {
+      "seq": 1,
+      "at": "2026-12-07T08:44:16.572Z",
+      "type": "station-connect",
+      "summary": "现场程序会话 sess-mxd0xmpg-5bcapn 已联机",
+      "sessionId": "sess-mxd0xmpg-5bcapn",
+      "addresses": {
+        "controller": 41885,
+        "devices": {
+          "old-serial": {
+            "port": 35179,
+            "mode": "line"
+          },
+          "new-serial": {
+            "port": 34643,
+            "mode": "binary"
+          },
+          "cabling": {
+            "port": 38315,
+            "mode": "udp"
+          },
+          "operator": {
+            "port": 36885,
+            "mode": "binary"
+          }
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-07T08:44:16.586Z",
+      "type": "wiring-observed",
+      "summary": "接线板：p0/t1 -> old connected=true",
+      "routeKey": "old"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-07T08:44:16.659Z",
+      "type": "echo-external",
+      "summary": "收到旧机回显 7e100203157f，无本会话对应发出记录（可能是机台自身回显/上一轮请求）",
+      "hex": "7e100203157f"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-07T08:44:16.748Z",
+      "type": "reply-without-request",
+      "summary": "线路 G:1 收到合法回信 7e100402167f，但无未决请求（作为现场证据留存）",
+      "replyKey": "old-serial:5:2"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-07T08:44:16.839Z",
+      "type": "reply-without-request",
+      "summary": "线路 G:2 收到合法回信 0202055503，但无未决请求（作为现场证据留存）",
+      "replyKey": "new-serial:10:1"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-07T08:44:17.018Z",
+      "type": "wiring-observed",
+      "summary": "接线板：p0/p2 -> n2 connected=true",
+      "routeKey": "n2"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-07T08:44:17.087Z",
+      "type": "identity-verified",
+      "summary": "联机身份：new-serial -> n2 gen=10 features=[monitor,read]（设备自述，能力仍需来件/效果核验）",
+      "name": "n2",
+      "features": [
+        "monitor",
+        "read"
+      ],
+      "generation": 10
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-07T08:44:17.173Z",
+      "type": "reply-without-request",
+      "summary": "线路 G:1 收到合法回信 7e100402167f，但无未决请求（作为现场证据留存）",
+      "replyKey": "old-serial:5:3"
+    },
+    {
+      "seq": 9,
+      "at": 32,
+      "type": "trial-display-changed",
+      "summary": "试用请求 T7 展示变化：n2#ch0:pending -> old#ch1:pos-confirmed",
+      "request": "T7",
+      "from": "n2#ch0:pending",
+      "to": "old#ch1:pos-confirmed",
+      "kind": "cross-end-reassignment-or-late-response"
+    }
+  ]
+}

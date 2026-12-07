@@ -10,3 +10,8 @@ coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# 现场程序运行期台账与演练报告（可用 --ledger/--report 指定到别处）
+/data/
+*.ledger.json
+*.report.json

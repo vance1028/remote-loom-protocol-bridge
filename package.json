@@ -7,6 +7,9 @@
   },
   "scripts": {
     "test": "node --test",
-    "bench": "node tools/bench.mjs"
+    "bench": "node tools/bench.mjs",
+    "field": "node tools/field.mjs",
+    "demo": "node tools/field.mjs demo",
+    "drill": "node tools/drill.mjs"
   }
 }
